@@ -40,7 +40,7 @@ const PAPER = [
      },
      {
       "n": 7,
-      "before": "Company cannot carry:",
+      "before": "Must go in Oliver’s own car:",
       "after": ""
      },
      {
@@ -225,7 +225,7 @@ const PAPER = [
      "It needs expensive equipment.",
      "It should be done by one person only.",
      "It should be tested first.",
-     "It has already been completed."
+     "It is no longer necessary."
     ],
     "items": [
      {
